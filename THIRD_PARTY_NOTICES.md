@@ -1,7 +1,9 @@
 # Third-party notices
 
-Form Studio is MIT licensed (see `LICENSE`). This file credits outside projects whose ideas Form Studio's code builds on,
-and records any outside material it contains.
+Form Studio is licensed under AGPL-3.0-or-later with the Form Studio Design Exception (see `LICENSE` and
+`LICENSE-EXCEPTION.md` in https://github.com/kaizensx/form-studio); 1.3.0 and earlier were MIT. This file credits
+outside projects whose ideas Form Studio's code builds on, and records any outside material it contains. The files
+mirrored here keep their authors' licences.
 
 Each entry says what was taken and whether any code or material was copied. Most entries are ideas
 **reimplemented** in Form Studio's own code, with no code copied ("Ideas reimplemented, no code copied"). Two entries

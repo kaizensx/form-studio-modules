@@ -1,0 +1,1540 @@
+{
+ "schema": 1,
+ "generated": "2026-12-01T14:54:15Z",
+ "run_url": "https://github.com/kaizensx/form-studio/actions/runs/46660456218",
+ "entries": [
+  {
+   "program": "blender",
+   "version": "5.2.3",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:59:57Z",
+   "step": "render a part through the scene script",
+   "message": "BlenderFailed: Blender could not render: Blender exited with code 3221225477.",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "723f08a4401502561eb763cdeacf8745b31e5f3f154d287d3830d97cf75dc2fb",
+   "last_good": ""
+  },
+  {
+   "program": "blender",
+   "version": "5.2.3",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:59:56Z",
+   "step": "render a part through the scene script",
+   "message": "BlenderFailed: Blender could not render: Blender exited with code 3221225477.",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "723f08a4401502561eb763cdeacf8745b31e5f3f154d287d3830d97cf75dc2fb",
+   "last_good": ""
+  },
+  {
+   "program": "blender",
+   "version": "5.2.3",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:59:55Z",
+   "step": "render a part through the scene script",
+   "message": "BlenderFailed: Blender could not render: Blender exited with code 3221225477.",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "723f08a4401502561eb763cdeacf8745b31e5f3f154d287d3830d97cf75dc2fb",
+   "last_good": ""
+  },
+  {
+   "program": "freecad",
+   "version": "1.1.4",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "date": "2026-12-01T14:01:04Z",
+   "step": "",
+   "message": "",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "4828741fc91ee37fafcdb97a1abacb18b04ba451ac4372d9ff7a7349b36f4d6d",
+   "last_good": "1.1.4"
+  },
+  {
+   "program": "freecad",
+   "version": "1.1.4",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-01T14:01:01Z",
+   "step": "",
+   "message": "",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "4828741fc91ee37fafcdb97a1abacb18b04ba451ac4372d9ff7a7349b36f4d6d",
+   "last_good": "1.1.4"
+  },
+  {
+   "program": "freecad",
+   "version": "1.1.4",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T14:00:59Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "4828741fc91ee37fafcdb97a1abacb18b04ba451ac4372d9ff7a7349b36f4d6d",
+   "last_good": "1.1.4"
+  },
+  {
+   "program": "freerouting",
+   "version": "2.5.0",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "date": "2026-12-01T14:02:33Z",
+   "step": "adapter",
+   "message": "this Form Studio has no routing adapter call (No module named 'form.board')",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "f6f51bb02245e8e717f9359bd260cc9c5c0b1bc0acc8b7cb2cd5b8ffeb5de3c7",
+   "last_good": ""
+  },
+  {
+   "program": "freerouting",
+   "version": "2.6.0",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T14:02:31Z",
+   "step": "install",
+   "message": "AppError: freerouting-2.6.0.jar unpacked, but its program (freerouting-2.5.0.jar) is not in it; nothing was installed.",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "last_good": ""
+  },
+  {
+   "program": "freerouting",
+   "version": "2.5.0",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T14:02:33Z",
+   "step": "route the test board",
+   "message": "The Routing module is installed but switched off (Settings > Modules, Use in Form Studio). It is off until you turn it on.",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "f6f51bb02245e8e717f9359bd260cc9c5c0b1bc0acc8b7cb2cd5b8ffeb5de3c7",
+   "last_good": ""
+  },
+  {
+   "program": "freerouting",
+   "version": "2.6.0",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T14:02:31Z",
+   "step": "install",
+   "message": "AppError: freerouting-2.6.0.jar unpacked, but its program (freerouting-2.5.0.jar) is not in it; nothing was installed.",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "last_good": ""
+  },
+  {
+   "program": "freerouting",
+   "version": "2.5.0",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "date": "2026-12-01T14:02:33Z",
+   "step": "route the test board",
+   "message": "The Routing module is installed but switched off (Settings > Modules, Use in Form Studio). It is off until you turn it on.",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "f6f51bb02245e8e717f9359bd260cc9c5c0b1bc0acc8b7cb2cd5b8ffeb5de3c7",
+   "last_good": ""
+  },
+  {
+   "program": "freerouting",
+   "version": "2.6.0",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "date": "2026-12-01T14:02:31Z",
+   "step": "install",
+   "message": "AppError: freerouting-2.6.0.jar unpacked, but its program (freerouting-2.5.0.jar) is not in it; nothing was installed.",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "last_good": ""
+  },
+  {
+   "program": "kicad",
+   "version": "10.0.8",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "date": "2026-12-01T14:02:23Z",
+   "step": "adapter",
+   "message": "this Form Studio has no board adapter call (No module named 'form.board')",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "5652b9ed52fca4aa63ec2ec61c8bfd4fab4f6a2fbfdb441def2972b0e9b2dfc7",
+   "last_good": ""
+  },
+  {
+   "program": "kicad",
+   "version": "10.0.8",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-01T14:02:23Z",
+   "step": "",
+   "message": "",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "5652b9ed52fca4aa63ec2ec61c8bfd4fab4f6a2fbfdb441def2972b0e9b2dfc7",
+   "last_good": "10.0.8"
+  },
+  {
+   "program": "kicad",
+   "version": "10.0.8",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T14:02:22Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "5652b9ed52fca4aa63ec2ec61c8bfd4fab4f6a2fbfdb441def2972b0e9b2dfc7",
+   "last_good": "10.0.8"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.10.11",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:59:36Z",
+   "step": "",
+   "message": "",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "66162d948f0627e48ba82ac049e56dadc168c4b0d8078fda3aefccee6d8896ad",
+   "last_good": "2026.11.30"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.11.29",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:59:32Z",
+   "step": "",
+   "message": "",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "e00322cb6e1954ee63ea64319e46e98babe1566178b52f069033f9463711f3ed",
+   "last_good": "2026.11.30"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.11.30",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:59:27Z",
+   "step": "",
+   "message": "",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "f2b208b279015ebdbaaeeb866a4a92d91c7bafca3a3f313598ead8e375767e28",
+   "last_good": "2026.11.30"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.10.11",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:59:36Z",
+   "step": "",
+   "message": "",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "66162d948f0627e48ba82ac049e56dadc168c4b0d8078fda3aefccee6d8896ad",
+   "last_good": "2026.11.30"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.11.29",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:59:31Z",
+   "step": "",
+   "message": "",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "e00322cb6e1954ee63ea64319e46e98babe1566178b52f069033f9463711f3ed",
+   "last_good": "2026.11.30"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.11.30",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:59:27Z",
+   "step": "",
+   "message": "",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "f2b208b279015ebdbaaeeb866a4a92d91c7bafca3a3f313598ead8e375767e28",
+   "last_good": "2026.11.30"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.10.11",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T13:59:36Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "66162d948f0627e48ba82ac049e56dadc168c4b0d8078fda3aefccee6d8896ad",
+   "last_good": "2026.11.30"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.11.29",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T13:59:31Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "e00322cb6e1954ee63ea64319e46e98babe1566178b52f069033f9463711f3ed",
+   "last_good": "2026.11.30"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.11.30",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T13:59:27Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "f2b208b279015ebdbaaeeb866a4a92d91c7bafca3a3f313598ead8e375767e28",
+   "last_good": "2026.11.30"
+  },
+  {
+   "program": "runtime.java",
+   "version": "25.0.5.1+2",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "date": "2026-12-01T14:02:37Z",
+   "step": "adapter",
+   "message": "this Form Studio has no routing adapter call (No module named 'form.board')",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "3260a1b9899f30ac80d737daafc053042c525249f52d066101fbf81d78d73f25",
+   "last_good": ""
+  },
+  {
+   "program": "runtime.java",
+   "version": "25.0.5.1+2",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T14:02:37Z",
+   "step": "route the test board",
+   "message": "The Routing module is installed but switched off (Settings > Modules, Use in Form Studio). It is off until you turn it on.",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "3260a1b9899f30ac80d737daafc053042c525249f52d066101fbf81d78d73f25",
+   "last_good": ""
+  },
+  {
+   "program": "runtime.java",
+   "version": "25.0.5.1+2",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "date": "2026-12-01T14:02:37Z",
+   "step": "route the test board",
+   "message": "The Routing module is installed but switched off (Settings > Modules, Use in Form Studio). It is off until you turn it on.",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "3260a1b9899f30ac80d737daafc053042c525249f52d066101fbf81d78d73f25",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "linux-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T13:56:57Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "01a9d25179df6495ecb3d402628232b31a10cff1f8991f052988383adf680eea",
+   "last_good": "02.09.02.62"
+  },
+  {
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "macos-arm64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T14:33:39Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "bcd8bbec4b95e673badb156de56fe6a9d86987425a7cf7d89807771373a20213",
+   "last_good": "02.09.02.62"
+  },
+  {
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "macos-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T14:51:10Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "bcd8bbec4b95e673badb156de56fe6a9d86987425a7cf7d89807771373a20213",
+   "last_good": "02.09.02.62"
+  },
+  {
+   "program": "slicer.bambu",
+   "version": "02.09.01.70",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:57:21Z",
+   "step": "",
+   "message": "",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "a4c0d5f94109cb2c2c07fb02ca1f740e96b586fbf3ae557a1647eeb5503a15b8",
+   "last_good": "02.09.02.62"
+  },
+  {
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:56:46Z",
+   "step": "",
+   "message": "",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "e99a704660a25beadfe4fb6a0ca18f9e4ecabcf044e9a8da002ed9365921d343",
+   "last_good": "02.09.02.62"
+  },
+  {
+   "program": "slicer.bambu",
+   "version": "02.09.01.70",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:57:19Z",
+   "step": "",
+   "message": "",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "a4c0d5f94109cb2c2c07fb02ca1f740e96b586fbf3ae557a1647eeb5503a15b8",
+   "last_good": "02.09.02.62"
+  },
+  {
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:56:43Z",
+   "step": "",
+   "message": "",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "e99a704660a25beadfe4fb6a0ca18f9e4ecabcf044e9a8da002ed9365921d343",
+   "last_good": "02.09.02.62"
+  },
+  {
+   "program": "slicer.bambu",
+   "version": "02.09.01.70",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T13:57:17Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "a4c0d5f94109cb2c2c07fb02ca1f740e96b586fbf3ae557a1647eeb5503a15b8",
+   "last_good": "02.09.02.62"
+  },
+  {
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T13:56:39Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "e99a704660a25beadfe4fb6a0ca18f9e4ecabcf044e9a8da002ed9365921d343",
+   "last_good": "02.09.02.62"
+  },
+  {
+   "program": "slicer.elegoo",
+   "version": "1.5.3.5",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "date": "2026-12-01T13:58:51Z",
+   "step": "harness",
+   "message": "TOMLDecodeError: Cannot declare ('slicer', 'elegoo') twice (at line 15, column 15)",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "0215cd958d6a52ae1bd33a5ad7509ecd1b156baf63fbe04333e04cf0305793e5",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.elegoo",
+   "version": "1.5.3.5",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "date": "2026-12-01T13:58:51Z",
+   "step": "harness",
+   "message": "TOMLDecodeError: Cannot declare ('slicer', 'elegoo') twice (at line 15, column 15)",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "0215cd958d6a52ae1bd33a5ad7509ecd1b156baf63fbe04333e04cf0305793e5",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.elegoo",
+   "version": "1.5.3.5",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "untested",
+   "date": "2026-12-01T13:58:51Z",
+   "step": "harness",
+   "message": "TOMLDecodeError: Cannot declare ('slicer', 'elegoo') twice (at line 15, column 15)",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "0215cd958d6a52ae1bd33a5ad7509ecd1b156baf63fbe04333e04cf0305793e5",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.orca",
+   "version": "2.5.1",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:58:06Z",
+   "step": "",
+   "message": "",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "f73194789c9a114974e3587f646bb627fa69c7686d949bf040fdb710c41515e8",
+   "last_good": "2.5.3"
+  },
+  {
+   "program": "slicer.orca",
+   "version": "2.5.2",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:57:51Z",
+   "step": "",
+   "message": "",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "730892ef174b0197e896234b8ade9df184966d2bec80cc83c8522715a25df54f",
+   "last_good": "2.5.3"
+  },
+  {
+   "program": "slicer.orca",
+   "version": "2.5.3",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:57:37Z",
+   "step": "",
+   "message": "",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "b584b648c650e317fa506490317a57f38d1cf9b71d94656c717ce8ed395ea5e2",
+   "last_good": "2.5.3"
+  },
+  {
+   "program": "slicer.orca",
+   "version": "2.5.1",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:58:04Z",
+   "step": "",
+   "message": "",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "f73194789c9a114974e3587f646bb627fa69c7686d949bf040fdb710c41515e8",
+   "last_good": "2.5.3"
+  },
+  {
+   "program": "slicer.orca",
+   "version": "2.5.2",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:57:49Z",
+   "step": "",
+   "message": "",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "730892ef174b0197e896234b8ade9df184966d2bec80cc83c8522715a25df54f",
+   "last_good": "2.5.3"
+  },
+  {
+   "program": "slicer.orca",
+   "version": "2.5.3",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-01T13:57:35Z",
+   "step": "",
+   "message": "",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "b584b648c650e317fa506490317a57f38d1cf9b71d94656c717ce8ed395ea5e2",
+   "last_good": "2.5.3"
+  },
+  {
+   "program": "slicer.orca",
+   "version": "2.5.1",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T13:58:02Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "f73194789c9a114974e3587f646bb627fa69c7686d949bf040fdb710c41515e8",
+   "last_good": "2.5.3"
+  },
+  {
+   "program": "slicer.orca",
+   "version": "2.5.2",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T13:57:47Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "730892ef174b0197e896234b8ade9df184966d2bec80cc83c8522715a25df54f",
+   "last_good": "2.5.3"
+  },
+  {
+   "program": "slicer.orca",
+   "version": "2.5.3",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-01T13:57:33Z",
+   "step": "",
+   "message": "",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "b584b648c650e317fa506490317a57f38d1cf9b71d94656c717ce8ed395ea5e2",
+   "last_good": "2.5.3"
+  },
+  {
+   "program": "slicer.prusa",
+   "version": "2.9.7",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:58:15Z",
+   "step": "cube20: print time (sanity band)",
+   "message": "None (expected [20, 21600])",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "5d4f395aeb6c344b300e0e1be37a0e1931622b642c3c3085eb19cdae211bc008",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.prusa",
+   "version": "2.9.7",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:58:13Z",
+   "step": "cube20: print time (sanity band)",
+   "message": "None (expected [20, 21600])",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "5d4f395aeb6c344b300e0e1be37a0e1931622b642c3c3085eb19cdae211bc008",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.prusa",
+   "version": "2.9.7",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:58:12Z",
+   "step": "cube20: print time (sanity band)",
+   "message": "None (expected [20, 21600])",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "5d4f395aeb6c344b300e0e1be37a0e1931622b642c3c3085eb19cdae211bc008",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.qidi",
+   "version": "1.2.5",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:58:33Z",
+   "step": "cube20: print time (sanity band)",
+   "message": "None (expected [20, 21600])",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "b95bd1a2811418d1baef886f919edf891043edd62077944eb5d89538973d76d5",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.qidi",
+   "version": "1.2.5",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:58:31Z",
+   "step": "cube20: print time (sanity band)",
+   "message": "None (expected [20, 21600])",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "b95bd1a2811418d1baef886f919edf891043edd62077944eb5d89538973d76d5",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.qidi",
+   "version": "1.2.5",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:58:30Z",
+   "step": "cube20: print time (sanity band)",
+   "message": "None (expected [20, 21600])",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "b95bd1a2811418d1baef886f919edf891043edd62077944eb5d89538973d76d5",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.snapmaker",
+   "version": "2.4.1",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "date": "2026-12-01T13:59:21Z",
+   "step": "harness",
+   "message": "TOMLDecodeError: Cannot declare ('slicer', 'snapmaker') twice (at line 15, column 18)",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "1f002e2168c576f800bcfd0509b5e164b5ad65a0963abc2bef8317d929d48c9d",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "date": "2026-12-01T13:59:06Z",
+   "step": "harness",
+   "message": "TOMLDecodeError: Cannot declare ('slicer', 'snapmaker') twice (at line 15, column 18)",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "a688de4c12daa38c53f3d9715853c5a4cf9b686db93a984fc877855f895cfe25",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.snapmaker",
+   "version": "2.4.1",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "date": "2026-12-01T13:59:21Z",
+   "step": "harness",
+   "message": "TOMLDecodeError: Cannot declare ('slicer', 'snapmaker') twice (at line 15, column 18)",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "1f002e2168c576f800bcfd0509b5e164b5ad65a0963abc2bef8317d929d48c9d",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "date": "2026-12-01T13:59:06Z",
+   "step": "harness",
+   "message": "TOMLDecodeError: Cannot declare ('slicer', 'snapmaker') twice (at line 15, column 18)",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "a688de4c12daa38c53f3d9715853c5a4cf9b686db93a984fc877855f895cfe25",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.snapmaker",
+   "version": "2.4.1",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "untested",
+   "date": "2026-12-01T13:59:21Z",
+   "step": "harness",
+   "message": "TOMLDecodeError: Cannot declare ('slicer', 'snapmaker') twice (at line 15, column 18)",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "1f002e2168c576f800bcfd0509b5e164b5ad65a0963abc2bef8317d929d48c9d",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "untested",
+   "date": "2026-12-01T13:59:06Z",
+   "step": "harness",
+   "message": "TOMLDecodeError: Cannot declare ('slicer', 'snapmaker') twice (at line 15, column 18)",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "a688de4c12daa38c53f3d9715853c5a4cf9b686db93a984fc877855f895cfe25",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.superslicer",
+   "version": "2.5.59.13",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:58:24Z",
+   "step": "cube20: print time (sanity band)",
+   "message": "None (expected [20, 21600])",
+   "adapters": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "sha256": "aefc6d051b3b3e6e1d1a571d66cb267a09d7cfbe2d8f889a433cd8ac5f787a69",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.superslicer",
+   "version": "2.5.59.13",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:58:22Z",
+   "step": "cube20: print time (sanity band)",
+   "message": "None (expected [20, 21600])",
+   "adapters": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "sha256": "aefc6d051b3b3e6e1d1a571d66cb267a09d7cfbe2d8f889a433cd8ac5f787a69",
+   "last_good": ""
+  },
+  {
+   "program": "slicer.superslicer",
+   "version": "2.5.59.13",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "date": "2026-12-01T13:58:20Z",
+   "step": "cube20: print time (sanity band)",
+   "message": "None (expected [20, 21600])",
+   "adapters": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "sha256": "aefc6d051b3b3e6e1d1a571d66cb267a09d7cfbe2d8f889a433cd8ac5f787a69",
+   "last_good": ""
+  }
+ ],
+ "history": [
+  {
+   "date": "2026-12-01T13:56:39Z",
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:56:43Z",
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:56:46Z",
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:56:57Z",
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "linux-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:57:17Z",
+   "program": "slicer.bambu",
+   "version": "02.09.01.70",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:57:19Z",
+   "program": "slicer.bambu",
+   "version": "02.09.01.70",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:57:21Z",
+   "program": "slicer.bambu",
+   "version": "02.09.01.70",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:57:33Z",
+   "program": "slicer.orca",
+   "version": "2.5.3",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:57:35Z",
+   "program": "slicer.orca",
+   "version": "2.5.3",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:57:37Z",
+   "program": "slicer.orca",
+   "version": "2.5.3",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:57:47Z",
+   "program": "slicer.orca",
+   "version": "2.5.2",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:57:49Z",
+   "program": "slicer.orca",
+   "version": "2.5.2",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:57:51Z",
+   "program": "slicer.orca",
+   "version": "2.5.2",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:58:02Z",
+   "program": "slicer.orca",
+   "version": "2.5.1",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:58:04Z",
+   "program": "slicer.orca",
+   "version": "2.5.1",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:58:06Z",
+   "program": "slicer.orca",
+   "version": "2.5.1",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:58:12Z",
+   "program": "slicer.prusa",
+   "version": "2.9.7",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "step": "cube20: print time (sanity band)"
+  },
+  {
+   "date": "2026-12-01T13:58:13Z",
+   "program": "slicer.prusa",
+   "version": "2.9.7",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "step": "cube20: print time (sanity band)"
+  },
+  {
+   "date": "2026-12-01T13:58:15Z",
+   "program": "slicer.prusa",
+   "version": "2.9.7",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "not_working",
+   "step": "cube20: print time (sanity band)"
+  },
+  {
+   "date": "2026-12-01T13:58:20Z",
+   "program": "slicer.superslicer",
+   "version": "2.5.59.13",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "step": "cube20: print time (sanity band)"
+  },
+  {
+   "date": "2026-12-01T13:58:22Z",
+   "program": "slicer.superslicer",
+   "version": "2.5.59.13",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "step": "cube20: print time (sanity band)"
+  },
+  {
+   "date": "2026-12-01T13:58:24Z",
+   "program": "slicer.superslicer",
+   "version": "2.5.59.13",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "not_working",
+   "step": "cube20: print time (sanity band)"
+  },
+  {
+   "date": "2026-12-01T13:58:30Z",
+   "program": "slicer.qidi",
+   "version": "1.2.5",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "step": "cube20: print time (sanity band)"
+  },
+  {
+   "date": "2026-12-01T13:58:31Z",
+   "program": "slicer.qidi",
+   "version": "1.2.5",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "step": "cube20: print time (sanity band)"
+  },
+  {
+   "date": "2026-12-01T13:58:33Z",
+   "program": "slicer.qidi",
+   "version": "1.2.5",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "not_working",
+   "step": "cube20: print time (sanity band)"
+  },
+  {
+   "date": "2026-12-01T13:58:51Z",
+   "program": "slicer.elegoo",
+   "version": "1.5.3.5",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "step": "harness"
+  },
+  {
+   "date": "2026-12-01T13:58:51Z",
+   "program": "slicer.elegoo",
+   "version": "1.5.3.5",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "step": "harness"
+  },
+  {
+   "date": "2026-12-01T13:58:51Z",
+   "program": "slicer.elegoo",
+   "version": "1.5.3.5",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "untested",
+   "step": "harness"
+  },
+  {
+   "date": "2026-12-01T13:59:06Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "step": "harness"
+  },
+  {
+   "date": "2026-12-01T13:59:06Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "step": "harness"
+  },
+  {
+   "date": "2026-12-01T13:59:06Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "untested",
+   "step": "harness"
+  },
+  {
+   "date": "2026-12-01T13:59:21Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.1",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "step": "harness"
+  },
+  {
+   "date": "2026-12-01T13:59:21Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.1",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "step": "harness"
+  },
+  {
+   "date": "2026-12-01T13:59:21Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.1",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "untested",
+   "step": "harness"
+  },
+  {
+   "date": "2026-12-01T13:59:27Z",
+   "program": "openscad",
+   "version": "2026.11.30",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:59:27Z",
+   "program": "openscad",
+   "version": "2026.11.30",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:59:27Z",
+   "program": "openscad",
+   "version": "2026.11.30",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:59:31Z",
+   "program": "openscad",
+   "version": "2026.11.29",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:59:31Z",
+   "program": "openscad",
+   "version": "2026.11.29",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:59:32Z",
+   "program": "openscad",
+   "version": "2026.11.29",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:59:36Z",
+   "program": "openscad",
+   "version": "2026.10.11",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:59:36Z",
+   "program": "openscad",
+   "version": "2026.10.11",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:59:36Z",
+   "program": "openscad",
+   "version": "2026.10.11",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T13:59:55Z",
+   "program": "blender",
+   "version": "5.2.3",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "step": "render a part through the scene script"
+  },
+  {
+   "date": "2026-12-01T13:59:56Z",
+   "program": "blender",
+   "version": "5.2.3",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "step": "render a part through the scene script"
+  },
+  {
+   "date": "2026-12-01T13:59:57Z",
+   "program": "blender",
+   "version": "5.2.3",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "not_working",
+   "step": "render a part through the scene script"
+  },
+  {
+   "date": "2026-12-01T14:00:59Z",
+   "program": "freecad",
+   "version": "1.1.4",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T14:01:01Z",
+   "program": "freecad",
+   "version": "1.1.4",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T14:01:04Z",
+   "program": "freecad",
+   "version": "1.1.4",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T14:02:22Z",
+   "program": "kicad",
+   "version": "10.0.8",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T14:02:23Z",
+   "program": "kicad",
+   "version": "10.0.8",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "step": "adapter"
+  },
+  {
+   "date": "2026-12-01T14:02:23Z",
+   "program": "kicad",
+   "version": "10.0.8",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T14:02:31Z",
+   "program": "freerouting",
+   "version": "2.6.0",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "not_working",
+   "step": "install"
+  },
+  {
+   "date": "2026-12-01T14:02:31Z",
+   "program": "freerouting",
+   "version": "2.6.0",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "step": "install"
+  },
+  {
+   "date": "2026-12-01T14:02:31Z",
+   "program": "freerouting",
+   "version": "2.6.0",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "step": "install"
+  },
+  {
+   "date": "2026-12-01T14:02:33Z",
+   "program": "freerouting",
+   "version": "2.5.0",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "step": "adapter"
+  },
+  {
+   "date": "2026-12-01T14:02:33Z",
+   "program": "freerouting",
+   "version": "2.5.0",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "step": "route the test board"
+  },
+  {
+   "date": "2026-12-01T14:02:33Z",
+   "program": "freerouting",
+   "version": "2.5.0",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "step": "route the test board"
+  },
+  {
+   "date": "2026-12-01T14:02:37Z",
+   "program": "runtime.java",
+   "version": "25.0.5.1+2",
+   "platform": "windows-x86_64",
+   "app": "1.1.0",
+   "verdict": "untested",
+   "step": "adapter"
+  },
+  {
+   "date": "2026-12-01T14:02:37Z",
+   "program": "runtime.java",
+   "version": "25.0.5.1+2",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "not_working",
+   "step": "route the test board"
+  },
+  {
+   "date": "2026-12-01T14:02:37Z",
+   "program": "runtime.java",
+   "version": "25.0.5.1+2",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "not_working",
+   "step": "route the test board"
+  },
+  {
+   "date": "2026-12-01T14:33:39Z",
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "macos-arm64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-01T14:51:10Z",
+   "program": "slicer.bambu",
+   "version": "02.09.02.62",
+   "platform": "macos-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  }
+ ],
+ "form_studio": {
+  "dev": "1.2.0",
+  "stable": "1.2.0",
+  "previous_stable": "1.1.0"
+ },
+ "apps": [
+  {
+   "version": "dev",
+   "ref": "dev",
+   "commit": "969cf655861f2b7dbb2f9541e9bb74896c8d9977",
+   "channel": "dev",
+   "form_studio": "1.2.0"
+  },
+  {
+   "version": "1.2.0",
+   "ref": "v1.2.0",
+   "commit": "b691d41c93cf500ace398956daa1c0a26f126321",
+   "channel": "stable",
+   "form_studio": "1.2.0"
+  },
+  {
+   "version": "1.1.0",
+   "ref": "v1.1.0",
+   "commit": "24c366ce42d7fdda2b16b85e6943c21c97b716dd",
+   "channel": "previous_stable",
+   "form_studio": "1.1.0"
+  }
+ ],
+ "programs": {
+  "slicer.bambu": {
+   "label": "Slicing for Bambu printers",
+   "latest": "02.09.02.62",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "02.09.01.70",
+    "1.2.0": "02.09.01.70"
+   }
+  },
+  "slicer.orca": {
+   "label": "Slicing for most printers",
+   "latest": "2.5.3",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "2.5.1",
+    "1.2.0": "2.5.1"
+   }
+  },
+  "slicer.prusa": {
+   "label": "Slicing for Prusa printers",
+   "latest": "2.9.7",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "2.9.7",
+    "1.2.0": "2.9.7"
+   }
+  },
+  "slicer.superslicer": {
+   "label": "Slicing with extra settings",
+   "latest": "2.5.59.13",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "2.5.59.13",
+    "1.2.0": "2.5.59.13"
+   }
+  },
+  "slicer.qidi": {
+   "label": "Slicing for QIDI printers",
+   "latest": "1.2.5",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "1.2.5",
+    "1.2.0": "1.2.5"
+   }
+  },
+  "slicer.elegoo": {
+   "label": "Slicing for Elegoo printers",
+   "latest": "1.5.3.5",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "1.5.3.5",
+    "1.2.0": "1.5.3.5"
+   }
+  },
+  "slicer.snapmaker": {
+   "label": "Slicing for Snapmaker printers",
+   "latest": "2.4.2",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "2.4.1",
+    "1.2.0": "2.4.1"
+   }
+  },
+  "openscad": {
+   "label": "Script CAD module",
+   "latest": "2026.11.30",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "2026.10.11",
+    "1.2.0": "2026.10.11"
+   }
+  },
+  "blender": {
+   "label": "Render module",
+   "latest": "5.2.3",
+   "checked": "2026-12-01T13:51:51Z",
+   "upstream_error": "https://download.blender.org/release/: HTTP 403",
+   "pinned": {
+    "dev": "5.2.3",
+    "1.2.0": "5.2.3"
+   }
+  },
+  "freecad": {
+   "label": "CAD exchange module",
+   "latest": "1.1.4",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "1.1.4",
+    "1.2.0": "1.1.4"
+   }
+  },
+  "kicad": {
+   "label": "Board module",
+   "latest": "10.0.8",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "10.0.8",
+    "1.2.0": "10.0.8"
+   }
+  },
+  "freerouting": {
+   "label": "Routing module",
+   "latest": "2.6.0",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "2.5.0",
+    "1.2.0": "2.5.0"
+   }
+  },
+  "runtime.java": {
+   "label": "Routing module's Java runtime",
+   "latest": "25.0.5.1+2",
+   "checked": "2026-12-01T13:51:51Z",
+   "pinned": {
+    "dev": "25.0.5.1+2",
+    "1.2.0": "25.0.5.1+2"
+   }
+  }
+ }
+}

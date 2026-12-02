@@ -7,7 +7,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:47Z",
    "step": "download",
@@ -19,7 +19,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:47Z",
    "step": "download",
@@ -31,7 +31,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:47Z",
    "step": "download",
@@ -43,7 +43,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:47Z",
    "step": "download",
@@ -55,7 +55,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:47Z",
    "step": "download",
@@ -67,7 +67,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:47Z",
    "step": "download",
@@ -118,7 +118,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:52:15Z",
    "step": "",
@@ -131,7 +131,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:51:43Z",
    "step": "",
@@ -144,7 +144,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:51:02Z",
    "step": "",
@@ -157,7 +157,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:52:10Z",
    "step": "",
@@ -170,7 +170,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:51:37Z",
    "step": "",
@@ -183,7 +183,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:50:54Z",
    "step": "",
@@ -235,7 +235,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:28:07Z",
    "step": "render a part through the scene script",
@@ -248,7 +248,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:27:35Z",
    "step": "render a part through the scene script",
@@ -261,7 +261,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:27:00Z",
    "step": "render a part through the scene script",
@@ -274,7 +274,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:28:06Z",
    "step": "render a part through the scene script",
@@ -287,7 +287,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:27:33Z",
    "step": "render a part through the scene script",
@@ -300,7 +300,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:26:58Z",
    "step": "render a part through the scene script",
@@ -352,7 +352,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:23:21Z",
    "step": "",
@@ -365,7 +365,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:23:19Z",
    "step": "",
@@ -391,7 +391,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:55:53Z",
    "step": "",
@@ -404,7 +404,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:55:50Z",
    "step": "",
@@ -430,7 +430,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:54:22Z",
    "step": "",
@@ -443,7 +443,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:54:10Z",
    "step": "",
@@ -469,7 +469,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:29:15Z",
    "step": "",
@@ -482,7 +482,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:29:12Z",
    "step": "",
@@ -508,7 +508,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:24:10Z",
    "step": "adapter",
@@ -521,7 +521,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:23:45Z",
    "step": "adapter",
@@ -534,7 +534,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:24:10Z",
    "step": "",
@@ -547,7 +547,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:23:45Z",
    "step": "",
@@ -586,7 +586,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T19:58:13Z",
    "step": "adapter",
@@ -599,7 +599,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T19:57:40Z",
    "step": "adapter",
@@ -612,7 +612,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:58:13Z",
    "step": "",
@@ -625,7 +625,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:57:40Z",
    "step": "",
@@ -664,7 +664,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:59:53Z",
    "step": "adapter",
@@ -677,7 +677,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:58:38Z",
    "step": "adapter",
@@ -690,7 +690,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:59:53Z",
    "step": "",
@@ -703,7 +703,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:58:38Z",
    "step": "",
@@ -742,7 +742,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:31:40Z",
    "step": "adapter",
@@ -755,7 +755,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:31:11Z",
    "step": "adapter",
@@ -768,7 +768,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:31:40Z",
    "step": "",
@@ -781,7 +781,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:31:11Z",
    "step": "",
@@ -820,7 +820,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T19:57:08Z",
    "step": "adapter",
@@ -833,7 +833,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:57:08Z",
    "step": "",
@@ -859,7 +859,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:57:21Z",
    "step": "adapter",
@@ -872,7 +872,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:57:21Z",
    "step": "",
@@ -898,7 +898,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:30:39Z",
    "step": "adapter",
@@ -911,7 +911,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:30:39Z",
    "step": "",
@@ -937,7 +937,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:47Z",
    "step": "",
@@ -950,7 +950,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:44Z",
    "step": "",
@@ -963,7 +963,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:40Z",
    "step": "",
@@ -976,7 +976,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:47Z",
    "step": "",
@@ -989,7 +989,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:44Z",
    "step": "",
@@ -1002,7 +1002,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:40Z",
    "step": "",
@@ -1054,7 +1054,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:50:10Z",
    "step": "",
@@ -1067,7 +1067,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:50:05Z",
    "step": "",
@@ -1080,7 +1080,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:50:00Z",
    "step": "",
@@ -1093,7 +1093,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:50:10Z",
    "step": "",
@@ -1106,7 +1106,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:50:05Z",
    "step": "",
@@ -1119,7 +1119,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:50:00Z",
    "step": "",
@@ -1171,7 +1171,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:45:27Z",
    "step": "",
@@ -1184,7 +1184,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:45:18Z",
    "step": "",
@@ -1197,7 +1197,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:45:09Z",
    "step": "",
@@ -1210,7 +1210,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:45:27Z",
    "step": "",
@@ -1223,7 +1223,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:45:18Z",
    "step": "",
@@ -1236,7 +1236,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:45:09Z",
    "step": "",
@@ -1288,7 +1288,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:26:28Z",
    "step": "",
@@ -1301,7 +1301,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:26:23Z",
    "step": "",
@@ -1314,7 +1314,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:26:17Z",
    "step": "",
@@ -1327,7 +1327,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:26:28Z",
    "step": "",
@@ -1340,7 +1340,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:26:23Z",
    "step": "",
@@ -1353,7 +1353,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:26:17Z",
    "step": "",
@@ -1405,7 +1405,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:24:34Z",
    "step": "adapter",
@@ -1418,7 +1418,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:24:34Z",
    "step": "",
@@ -1444,7 +1444,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T19:58:43Z",
    "step": "adapter",
@@ -1457,7 +1457,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:58:43Z",
    "step": "",
@@ -1483,7 +1483,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T19:01:03Z",
    "step": "adapter",
@@ -1496,7 +1496,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:01:02Z",
    "step": "",
@@ -1522,7 +1522,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:32:10Z",
    "step": "adapter",
@@ -1535,7 +1535,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:32:10Z",
    "step": "",
@@ -1561,7 +1561,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:21:59Z",
    "step": "",
@@ -1574,7 +1574,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:21:52Z",
    "step": "",
@@ -1587,7 +1587,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:21:58Z",
    "step": "",
@@ -1600,7 +1600,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:21:51Z",
    "step": "",
@@ -1639,7 +1639,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:48:15Z",
    "step": "",
@@ -1652,7 +1652,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:47:55Z",
    "step": "",
@@ -1665,7 +1665,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:48:13Z",
    "step": "",
@@ -1678,7 +1678,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:47:53Z",
    "step": "",
@@ -1717,7 +1717,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:39:49Z",
    "step": "",
@@ -1730,7 +1730,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:38:58Z",
    "step": "",
@@ -1743,7 +1743,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:39:44Z",
    "step": "",
@@ -1756,7 +1756,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:38:49Z",
    "step": "",
@@ -1795,7 +1795,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:23:47Z",
    "step": "",
@@ -1808,7 +1808,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:23:16Z",
    "step": "",
@@ -1821,7 +1821,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:23:45Z",
    "step": "",
@@ -1834,7 +1834,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:23:13Z",
    "step": "",
@@ -1873,7 +1873,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:33Z",
    "step": "harness",
@@ -1886,7 +1886,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:33Z",
    "step": "harness",
@@ -1912,7 +1912,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T19:49:34Z",
    "step": "harness",
@@ -1925,7 +1925,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T19:49:33Z",
    "step": "harness",
@@ -1951,7 +1951,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:44:06Z",
    "step": "harness",
@@ -1964,7 +1964,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:44:06Z",
    "step": "harness",
@@ -1990,7 +1990,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:25:32Z",
    "step": "harness",
@@ -2003,7 +2003,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:25:32Z",
    "step": "harness",
@@ -2029,7 +2029,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:21Z",
    "step": "",
@@ -2042,7 +2042,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:14Z",
    "step": "",
@@ -2055,7 +2055,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:07Z",
    "step": "",
@@ -2068,7 +2068,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:20Z",
    "step": "",
@@ -2081,7 +2081,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:13Z",
    "step": "",
@@ -2094,7 +2094,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:22:06Z",
    "step": "",
@@ -2146,7 +2146,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:49:00Z",
    "step": "",
@@ -2159,7 +2159,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:48:45Z",
    "step": "",
@@ -2172,7 +2172,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T19:48:28Z",
    "step": "",
@@ -2185,7 +2185,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:48:58Z",
    "step": "",
@@ -2198,7 +2198,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:48:44Z",
    "step": "",
@@ -2211,7 +2211,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T19:48:27Z",
    "step": "",
@@ -2263,7 +2263,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:42:02Z",
    "step": "",
@@ -2276,7 +2276,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:41:12Z",
    "step": "",
@@ -2289,7 +2289,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:40:33Z",
    "step": "",
@@ -2302,7 +2302,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:41:56Z",
    "step": "",
@@ -2315,7 +2315,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:41:08Z",
    "step": "",
@@ -2328,7 +2328,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:40:28Z",
    "step": "",
@@ -2380,7 +2380,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:24:39Z",
    "step": "",
@@ -2393,7 +2393,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:24:22Z",
    "step": "",
@@ -2406,7 +2406,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "date": "2026-12-01T18:24:04Z",
    "step": "",
@@ -2419,7 +2419,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:24:37Z",
    "step": "",
@@ -2432,7 +2432,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:24:20Z",
    "step": "",
@@ -2445,7 +2445,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "date": "2026-12-01T18:24:02Z",
    "step": "",
@@ -2497,7 +2497,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T19:49:08Z",
    "step": "cube20: print time (sanity band)",
@@ -2510,7 +2510,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T19:49:07Z",
    "step": "cube20: print time (sanity band)",
@@ -2536,7 +2536,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:42:22Z",
    "step": "cube20: print time (sanity band)",
@@ -2549,7 +2549,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:42:19Z",
    "step": "cube20: print time (sanity band)",
@@ -2575,7 +2575,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:24:50Z",
    "step": "cube20: print time (sanity band)",
@@ -2588,7 +2588,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:24:48Z",
    "step": "cube20: print time (sanity band)",
@@ -2614,7 +2614,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:22:30Z",
    "step": "cube20: print time (sanity band)",
@@ -2627,7 +2627,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:22:29Z",
    "step": "cube20: print time (sanity band)",
@@ -2653,7 +2653,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T19:49:20Z",
    "step": "cube20: print time (sanity band)",
@@ -2666,7 +2666,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T19:49:19Z",
    "step": "cube20: print time (sanity band)",
@@ -2692,7 +2692,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:43:04Z",
    "step": "cube20: print time (sanity band)",
@@ -2705,7 +2705,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:43:01Z",
    "step": "cube20: print time (sanity band)",
@@ -2731,7 +2731,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:25:10Z",
    "step": "cube20: print time (sanity band)",
@@ -2744,7 +2744,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:25:09Z",
    "step": "cube20: print time (sanity band)",
@@ -2770,7 +2770,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:36Z",
    "step": "harness",
@@ -2783,7 +2783,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:33Z",
    "step": "no build",
@@ -2795,7 +2795,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:36Z",
    "step": "harness",
@@ -2808,7 +2808,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:22:33Z",
    "step": "no build",
@@ -2845,7 +2845,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T19:49:54Z",
    "step": "harness",
@@ -2858,7 +2858,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T19:49:43Z",
    "step": "harness",
@@ -2871,7 +2871,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T19:49:54Z",
    "step": "harness",
@@ -2884,7 +2884,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T19:49:43Z",
    "step": "harness",
@@ -2923,7 +2923,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:44:59Z",
    "step": "harness",
@@ -2936,7 +2936,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:44:33Z",
    "step": "harness",
@@ -2949,7 +2949,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:44:59Z",
    "step": "harness",
@@ -2962,7 +2962,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:44:33Z",
    "step": "harness",
@@ -3001,7 +3001,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:26:10Z",
    "step": "harness",
@@ -3014,7 +3014,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "date": "2026-12-01T18:25:51Z",
    "step": "harness",
@@ -3027,7 +3027,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:26:10Z",
    "step": "harness",
@@ -3040,7 +3040,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "date": "2026-12-01T18:25:51Z",
    "step": "harness",
@@ -3079,7 +3079,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:22:26Z",
    "step": "cube20: print time (sanity band)",
@@ -3092,7 +3092,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:22:25Z",
    "step": "cube20: print time (sanity band)",
@@ -3118,7 +3118,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T19:49:13Z",
    "step": "cube20: print time (sanity band)",
@@ -3131,7 +3131,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T19:49:12Z",
    "step": "cube20: print time (sanity band)",
@@ -3157,7 +3157,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:42:37Z",
    "step": "cube20: print time (sanity band)",
@@ -3170,7 +3170,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:42:34Z",
    "step": "cube20: print time (sanity band)",
@@ -3196,7 +3196,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:25:00Z",
    "step": "cube20: print time (sanity band)",
@@ -3209,7 +3209,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "date": "2026-12-01T18:24:58Z",
    "step": "cube20: print time (sanity band)",
@@ -3247,7 +3247,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3256,7 +3256,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3283,7 +3283,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3292,7 +3292,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3310,7 +3310,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3319,7 +3319,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3337,7 +3337,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3346,7 +3346,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3364,7 +3364,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3373,7 +3373,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3391,7 +3391,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -3400,7 +3400,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -3418,7 +3418,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -3427,7 +3427,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -3445,7 +3445,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -3454,7 +3454,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -3463,7 +3463,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -3472,7 +3472,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -3490,7 +3490,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -3499,7 +3499,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -3517,7 +3517,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -3526,7 +3526,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -3544,7 +3544,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3553,7 +3553,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3571,7 +3571,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3589,7 +3589,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3598,7 +3598,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3607,7 +3607,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3634,7 +3634,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -3643,7 +3643,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -3661,7 +3661,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3670,7 +3670,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3688,7 +3688,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -3697,7 +3697,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3706,7 +3706,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "install"
   },
@@ -3715,7 +3715,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "install"
   },
@@ -3733,7 +3733,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -3742,7 +3742,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "route the test board"
   },
@@ -3760,7 +3760,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -3769,7 +3769,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "route the test board"
   },
@@ -3823,7 +3823,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3832,7 +3832,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3841,7 +3841,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3850,7 +3850,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3868,7 +3868,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3877,7 +3877,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3895,7 +3895,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3904,7 +3904,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3922,7 +3922,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3931,7 +3931,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3949,7 +3949,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3967,7 +3967,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -3976,7 +3976,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -3994,7 +3994,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4003,7 +4003,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -4012,7 +4012,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -4030,7 +4030,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -4039,7 +4039,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -4048,7 +4048,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -4057,7 +4057,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -4075,7 +4075,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "no build"
   },
@@ -4084,7 +4084,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "no build"
   },
@@ -4111,7 +4111,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -4120,7 +4120,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -4138,7 +4138,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4147,7 +4147,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4165,7 +4165,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4174,7 +4174,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4183,7 +4183,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4192,7 +4192,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4219,7 +4219,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4228,7 +4228,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -4237,7 +4237,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -4255,7 +4255,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4264,7 +4264,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4282,7 +4282,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4291,7 +4291,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -4300,7 +4300,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -4318,7 +4318,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -4327,7 +4327,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -4354,7 +4354,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4363,7 +4363,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4381,7 +4381,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -4390,7 +4390,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -4408,7 +4408,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -4417,7 +4417,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -4435,7 +4435,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4444,7 +4444,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4462,7 +4462,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -4471,7 +4471,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "install"
   },
@@ -4480,7 +4480,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "install"
   },
@@ -4498,7 +4498,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -4507,7 +4507,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -4516,7 +4516,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "route the test board"
   },
@@ -4534,7 +4534,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -4543,7 +4543,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "route the test board"
   },
@@ -4561,7 +4561,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -4570,7 +4570,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -4588,7 +4588,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -4597,7 +4597,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -4615,7 +4615,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -4624,7 +4624,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -4651,7 +4651,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4660,7 +4660,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4669,7 +4669,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4687,7 +4687,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4696,7 +4696,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4705,7 +4705,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4732,7 +4732,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -4741,7 +4741,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -4759,7 +4759,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -4768,7 +4768,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -4786,7 +4786,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -4795,7 +4795,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -4813,7 +4813,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4822,7 +4822,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4840,7 +4840,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -4849,7 +4849,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4858,7 +4858,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "install"
   },
@@ -4867,7 +4867,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "install"
   },
@@ -4885,7 +4885,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "route the test board"
   },
@@ -4903,7 +4903,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -4912,7 +4912,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -4921,7 +4921,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "route the test board"
   },
@@ -4948,7 +4948,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4957,7 +4957,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -4975,7 +4975,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -4984,7 +4984,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5002,7 +5002,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5011,7 +5011,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5029,7 +5029,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5038,7 +5038,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5056,7 +5056,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5065,7 +5065,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5083,7 +5083,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5092,7 +5092,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5110,7 +5110,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5119,7 +5119,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5137,7 +5137,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5146,7 +5146,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5155,7 +5155,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5164,7 +5164,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5182,7 +5182,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5191,7 +5191,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5218,7 +5218,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5227,7 +5227,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5236,7 +5236,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5245,7 +5245,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5263,7 +5263,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5272,7 +5272,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5290,7 +5290,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5308,7 +5308,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5326,7 +5326,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5344,7 +5344,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5353,7 +5353,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5362,7 +5362,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5380,7 +5380,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5389,7 +5389,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5407,7 +5407,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5416,7 +5416,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5434,7 +5434,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5443,7 +5443,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5461,7 +5461,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5470,7 +5470,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5488,7 +5488,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5497,7 +5497,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5515,7 +5515,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5524,7 +5524,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -5533,7 +5533,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5542,7 +5542,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5560,7 +5560,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5569,7 +5569,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5587,7 +5587,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5596,7 +5596,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -5614,7 +5614,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5623,7 +5623,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5641,7 +5641,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5650,7 +5650,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5677,7 +5677,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5686,7 +5686,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5704,7 +5704,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5713,7 +5713,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5731,7 +5731,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5740,7 +5740,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5758,7 +5758,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5767,7 +5767,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5785,7 +5785,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5794,7 +5794,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5812,7 +5812,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5821,7 +5821,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -5839,7 +5839,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -5848,7 +5848,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5857,7 +5857,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "install"
   },
@@ -5866,7 +5866,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "install"
   },
@@ -5893,7 +5893,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -5902,7 +5902,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "route the test board"
   },
@@ -5911,7 +5911,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "route the test board"
   },
@@ -5929,7 +5929,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -5947,7 +5947,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -5956,7 +5956,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -5965,7 +5965,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "install"
   },
@@ -5974,7 +5974,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "install"
   },
@@ -6001,7 +6001,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -6010,7 +6010,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "route the test board"
   },
@@ -6019,7 +6019,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -6028,7 +6028,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "route the test board"
   },
@@ -6055,7 +6055,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6064,7 +6064,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6082,7 +6082,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6091,7 +6091,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6109,7 +6109,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6118,7 +6118,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6136,7 +6136,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6145,7 +6145,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6163,7 +6163,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6172,7 +6172,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6190,7 +6190,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -6199,7 +6199,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -6217,7 +6217,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -6226,7 +6226,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -6235,7 +6235,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -6244,7 +6244,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -6262,7 +6262,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "no build"
   },
@@ -6271,7 +6271,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "no build"
   },
@@ -6289,7 +6289,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -6298,7 +6298,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -6316,7 +6316,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6325,7 +6325,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6343,7 +6343,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6352,7 +6352,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6370,7 +6370,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -6379,7 +6379,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -6397,7 +6397,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -6406,7 +6406,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -6424,7 +6424,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -6433,7 +6433,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "download"
   },
@@ -6451,7 +6451,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6460,7 +6460,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6487,7 +6487,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6496,7 +6496,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6514,7 +6514,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6523,7 +6523,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6550,7 +6550,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -6559,7 +6559,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6568,7 +6568,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6577,7 +6577,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6604,7 +6604,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6613,7 +6613,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6622,7 +6622,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -6631,7 +6631,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6649,7 +6649,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6658,7 +6658,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6676,7 +6676,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "linux-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -6685,7 +6685,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "linux-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6703,7 +6703,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6712,7 +6712,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6730,7 +6730,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -6739,7 +6739,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -6757,7 +6757,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -6766,7 +6766,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -6784,7 +6784,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -6793,7 +6793,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -6802,7 +6802,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -6811,7 +6811,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -6829,7 +6829,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -6838,7 +6838,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -6865,7 +6865,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -6874,7 +6874,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -6883,7 +6883,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6892,7 +6892,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6910,7 +6910,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6919,7 +6919,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6937,7 +6937,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -6946,7 +6946,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -6973,7 +6973,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -6982,7 +6982,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -7000,7 +7000,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -7009,7 +7009,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -7027,7 +7027,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -7036,7 +7036,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "render a part through the scene script"
   },
@@ -7054,7 +7054,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7063,7 +7063,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7081,7 +7081,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -7090,7 +7090,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7108,7 +7108,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -7117,7 +7117,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7135,7 +7135,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -7144,7 +7144,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7162,7 +7162,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "windows-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -7171,7 +7171,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "windows-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7189,7 +7189,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7198,7 +7198,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7216,7 +7216,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7225,7 +7225,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7243,7 +7243,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7252,7 +7252,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7270,7 +7270,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7279,7 +7279,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7297,7 +7297,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7306,7 +7306,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7324,7 +7324,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7333,7 +7333,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7351,7 +7351,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7360,7 +7360,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7378,7 +7378,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7387,7 +7387,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7396,7 +7396,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7405,7 +7405,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7423,7 +7423,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7432,7 +7432,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7450,7 +7450,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7459,7 +7459,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7486,7 +7486,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7495,7 +7495,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7513,7 +7513,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7522,7 +7522,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7540,7 +7540,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7549,7 +7549,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7567,7 +7567,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7576,7 +7576,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7594,7 +7594,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -7603,7 +7603,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7621,7 +7621,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -7630,7 +7630,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7648,7 +7648,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -7657,7 +7657,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7675,7 +7675,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-x86_64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7684,7 +7684,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-x86_64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -7702,7 +7702,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7711,7 +7711,7 @@
    "program": "slicer.bambu",
    "version": "02.09.02.62",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7729,7 +7729,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7738,7 +7738,7 @@
    "program": "slicer.bambu",
    "version": "02.09.01.70",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7756,7 +7756,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7765,7 +7765,7 @@
    "program": "slicer.orca",
    "version": "2.5.3",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7783,7 +7783,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7792,7 +7792,7 @@
    "program": "slicer.orca",
    "version": "2.5.2",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7810,7 +7810,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -7819,7 +7819,7 @@
    "program": "slicer.orca",
    "version": "2.5.1",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7837,7 +7837,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7846,7 +7846,7 @@
    "program": "slicer.prusa",
    "version": "2.9.7",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7864,7 +7864,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7873,7 +7873,7 @@
    "program": "slicer.superslicer",
    "version": "2.5.59.13",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7882,7 +7882,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7900,7 +7900,7 @@
    "program": "slicer.qidi",
    "version": "1.2.5",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "not_working",
    "step": "cube20: print time (sanity band)"
   },
@@ -7909,7 +7909,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7927,7 +7927,7 @@
    "program": "slicer.elegoo",
    "version": "1.5.3.5",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7936,7 +7936,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7945,7 +7945,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.2",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7963,7 +7963,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7972,7 +7972,7 @@
    "program": "slicer.snapmaker",
    "version": "2.4.1",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "untested",
    "step": "harness"
   },
@@ -7990,7 +7990,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -7999,7 +7999,7 @@
    "program": "openscad",
    "version": "2026.11.30",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -8017,7 +8017,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -8026,7 +8026,7 @@
    "program": "openscad",
    "version": "2026.11.29",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -8044,7 +8044,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -8053,7 +8053,7 @@
    "program": "openscad",
    "version": "2026.10.11",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -8080,7 +8080,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -8089,7 +8089,7 @@
    "program": "blender",
    "version": "5.3.0",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -8107,7 +8107,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -8116,7 +8116,7 @@
    "program": "blender",
    "version": "5.2.5",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -8134,7 +8134,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -8143,7 +8143,7 @@
    "program": "blender",
    "version": "5.2.3",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -8161,7 +8161,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -8170,7 +8170,7 @@
    "program": "freecad",
    "version": "1.1.4",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "works",
    "step": ""
   },
@@ -8188,7 +8188,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -8197,7 +8197,7 @@
    "program": "kicad",
    "version": "10.0.8",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -8215,7 +8215,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -8224,7 +8224,7 @@
    "program": "freerouting",
    "version": "2.6.0",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -8242,7 +8242,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -8251,7 +8251,7 @@
    "program": "freerouting",
    "version": "2.5.0",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -8269,7 +8269,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-arm64",
-   "app": "1.1.0",
+   "app": "retired-1.1.0",
    "verdict": "untested",
    "step": "adapter"
   },
@@ -8278,7 +8278,7 @@
    "program": "runtime.java",
    "version": "25.0.5.1+2",
    "platform": "macos-arm64",
-   "app": "1.2.0",
+   "app": "retired-1.2.0",
    "verdict": "works",
    "step": ""
   },
@@ -9051,7 +9051,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "02.09.01.70",
-    "1.2.0": "02.09.01.70"
+    "retired-1.2.0": "02.09.01.70"
    }
   },
   "slicer.orca": {
@@ -9060,7 +9060,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "2.5.1",
-    "1.2.0": "2.5.1"
+    "retired-1.2.0": "2.5.1"
    }
   },
   "slicer.prusa": {
@@ -9069,7 +9069,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "2.9.7",
-    "1.2.0": "2.9.7"
+    "retired-1.2.0": "2.9.7"
    }
   },
   "slicer.superslicer": {
@@ -9078,7 +9078,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "2.5.59.13",
-    "1.2.0": "2.5.59.13"
+    "retired-1.2.0": "2.5.59.13"
    }
   },
   "slicer.qidi": {
@@ -9087,7 +9087,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "1.2.5",
-    "1.2.0": "1.2.5"
+    "retired-1.2.0": "1.2.5"
    }
   },
   "slicer.elegoo": {
@@ -9096,7 +9096,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "1.5.3.5",
-    "1.2.0": "1.5.3.5"
+    "retired-1.2.0": "1.5.3.5"
    }
   },
   "slicer.snapmaker": {
@@ -9105,7 +9105,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "2.4.1",
-    "1.2.0": "2.4.1"
+    "retired-1.2.0": "2.4.1"
    }
   },
   "openscad": {
@@ -9114,7 +9114,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "2026.10.11",
-    "1.2.0": "2026.10.11"
+    "retired-1.2.0": "2026.10.11"
    }
   },
   "blender": {
@@ -9123,7 +9123,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "5.2.3",
-    "1.2.0": "5.2.3"
+    "retired-1.2.0": "5.2.3"
    }
   },
   "freecad": {
@@ -9132,7 +9132,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "1.1.4",
-    "1.2.0": "1.1.4"
+    "retired-1.2.0": "1.1.4"
    }
   },
   "kicad": {
@@ -9141,7 +9141,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "10.0.8",
-    "1.2.0": "10.0.8"
+    "retired-1.2.0": "10.0.8"
    }
   },
   "freerouting": {
@@ -9150,7 +9150,7 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "2.5.0",
-    "1.2.0": "2.5.0"
+    "retired-1.2.0": "2.5.0"
    }
   },
   "runtime.java": {
@@ -9159,8 +9159,28 @@
    "checked": "2026-12-02T02:33:00Z",
    "pinned": {
     "dev": "25.0.5.1+2",
-    "1.2.0": "25.0.5.1+2"
+    "retired-1.2.0": "25.0.5.1+2"
    }
   }
- }
+ },
+ "retired": [
+  {
+   "app": "1.1.0",
+   "as": "retired-1.1.0",
+   "date": "2026-12-02T11:41:05Z",
+   "reason": "release deleted before the 1.0.0 launch (history restarted at 1.0.0, plan D6b)",
+   "entries": 83,
+   "history": 186,
+   "pinned": 0
+  },
+  {
+   "app": "1.2.0",
+   "as": "retired-1.2.0",
+   "date": "2026-12-02T11:41:05Z",
+   "reason": "release deleted before the 1.0.0 launch (history restarted at 1.0.0, plan D6b)",
+   "entries": 83,
+   "history": 186,
+   "pinned": 13
+  }
+ ]
 }

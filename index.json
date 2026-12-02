@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-11-28T22:21:01Z",
+ "updated": "2026-12-02T04:50:19Z",
  "repo": "kaizensx/form-studio-modules",
  "locks": [
   {
@@ -20,6 +20,14 @@
    "date": "2026-11-28T19:26:07Z",
    "url": "https://github.com/kaizensx/form-studio-modules/releases/download/modules-1.1.0/lock.json",
    "note": "the lock 1.2.0 ships (dev builds 1.2.0-dev and later)"
+  },
+  {
+   "tag": "modules-1.1.1",
+   "app": ">=1.0.0",
+   "sha256": "20cd968ee425e018a6c46cc7ca77418af546689358e341213b9af485933be111",
+   "size": 253752,
+   "date": "2026-12-02T04:39:51Z",
+   "url": "https://github.com/kaizensx/form-studio-modules/releases/download/modules-1.1.1/lock.json"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-06T14:23:24Z",
- "run_url": "https://github.com/kaizensx/form-studio/actions/runs/47657737363",
+ "generated": "2026-12-07T16:30:31Z",
+ "run_url": "https://github.com/kaizensx/form-studio/actions/runs/47863563975",
  "entries": [
   {
    "program": "blender",
@@ -378,7 +378,7 @@
    "platform": "linux-x86_64",
    "app": "1.2.0",
    "verdict": "untested",
-   "date": "2026-12-06T14:07:46Z",
+   "date": "2026-12-07T16:21:14Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
@@ -390,7 +390,7 @@
    "platform": "linux-x86_64",
    "app": "1.2.1",
    "verdict": "untested",
-   "date": "2026-12-06T14:07:46Z",
+   "date": "2026-12-07T16:21:14Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
@@ -415,7 +415,7 @@
    "platform": "linux-x86_64",
    "app": "dev",
    "verdict": "untested",
-   "date": "2026-12-06T14:07:46Z",
+   "date": "2026-12-07T16:21:14Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
@@ -489,7 +489,7 @@
    "platform": "macos-arm64",
    "app": "1.2.0",
    "verdict": "untested",
-   "date": "2026-12-06T14:16:54Z",
+   "date": "2026-12-07T16:24:38Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
@@ -501,7 +501,7 @@
    "platform": "macos-arm64",
    "app": "1.2.1",
    "verdict": "untested",
-   "date": "2026-12-06T14:16:54Z",
+   "date": "2026-12-07T16:24:38Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
@@ -526,7 +526,7 @@
    "platform": "macos-arm64",
    "app": "dev",
    "verdict": "untested",
-   "date": "2026-12-06T14:16:54Z",
+   "date": "2026-12-07T16:24:38Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
@@ -600,7 +600,7 @@
    "platform": "macos-x86_64",
    "app": "1.2.0",
    "verdict": "untested",
-   "date": "2026-12-06T14:20:34Z",
+   "date": "2026-12-07T16:27:44Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
@@ -612,7 +612,7 @@
    "platform": "macos-x86_64",
    "app": "1.2.1",
    "verdict": "untested",
-   "date": "2026-12-06T14:20:34Z",
+   "date": "2026-12-07T16:27:44Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
@@ -637,7 +637,7 @@
    "platform": "macos-x86_64",
    "app": "dev",
    "verdict": "untested",
-   "date": "2026-12-06T14:20:34Z",
+   "date": "2026-12-07T16:27:44Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
@@ -711,7 +711,7 @@
    "platform": "windows-x86_64",
    "app": "1.2.0",
    "verdict": "untested",
-   "date": "2026-12-06T14:05:34Z",
+   "date": "2026-12-07T16:20:06Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
@@ -723,7 +723,7 @@
    "platform": "windows-x86_64",
    "app": "1.2.1",
    "verdict": "untested",
-   "date": "2026-12-06T14:05:34Z",
+   "date": "2026-12-07T16:20:06Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
@@ -748,7 +748,7 @@
    "platform": "windows-x86_64",
    "app": "dev",
    "verdict": "untested",
-   "date": "2026-12-06T14:05:34Z",
+   "date": "2026-12-07T16:20:06Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
@@ -1277,7 +1277,7 @@
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
    "sha256": "3be2913659ba0be4ab05f430b19a0e528405108249f8b8a949e914acfb807d43",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1285,13 +1285,27 @@
    "platform": "linux-x86_64",
    "app": "1.2.0",
    "verdict": "works",
-   "date": "2026-12-06T14:07:39Z",
+   "date": "2026-12-07T16:21:14Z",
    "step": "",
    "message": "",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
    "sha256": "3960497f4c8c543a1a773f24b4c5d34d10bd7947c15b13c3243aab6369457f97",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "linux-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-07T16:21:09Z",
+   "step": "",
+   "message": "",
+   "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
+   "sha256": "634b35023ad43834d30482b9b5d09ce13205064515bdacc9bd401d3c0f859134",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1305,7 +1319,7 @@
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
    "sha256": "3be2913659ba0be4ab05f430b19a0e528405108249f8b8a949e914acfb807d43",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1313,13 +1327,27 @@
    "platform": "linux-x86_64",
    "app": "1.2.1",
    "verdict": "works",
-   "date": "2026-12-06T14:07:37Z",
+   "date": "2026-12-07T16:21:14Z",
    "step": "",
    "message": "",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
    "sha256": "3960497f4c8c543a1a773f24b4c5d34d10bd7947c15b13c3243aab6369457f97",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "linux-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "date": "2026-12-07T16:21:08Z",
+   "step": "",
+   "message": "",
+   "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
+   "sha256": "634b35023ad43834d30482b9b5d09ce13205064515bdacc9bd401d3c0f859134",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1332,7 +1360,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "35b7248e033563cbb6dc0dbe562ef37deeca13bc98de27f64ec9126f13ecad0c",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1345,7 +1373,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "0341c276163473761105160c3f884536a8ea2f699b56c8a9a6edbe51f92a65e2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1358,7 +1386,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "9656bd317a1e5afd6490d141ae753fc4131154f4878aaf37f6f3353bd5189475",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1372,7 +1400,7 @@
    "adapters": "9c881f3642b9fe96bcf6f455dfd05d376fd49f08",
    "sha256": "b67d4720dc28d5b22fb0d42beb98152ea1ebd93a7ba6547700526a5e9707ec9c",
    "build_commit": "b9b9870d",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1386,7 +1414,7 @@
    "adapters": "9c881f3642b9fe96bcf6f455dfd05d376fd49f08",
    "sha256": "c53bf1d50bb9cb4a480130312dcd12e6fd3cce52059eca1ce42005074ae8d8e6",
    "build_commit": "40f83a65",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1400,7 +1428,7 @@
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
    "sha256": "3be2913659ba0be4ab05f430b19a0e528405108249f8b8a949e914acfb807d43",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1408,13 +1436,27 @@
    "platform": "linux-x86_64",
    "app": "dev",
    "verdict": "works",
-   "date": "2026-12-06T14:07:36Z",
+   "date": "2026-12-07T16:21:14Z",
    "step": "",
    "message": "",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
    "sha256": "3960497f4c8c543a1a773f24b4c5d34d10bd7947c15b13c3243aab6369457f97",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "linux-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-07T16:21:06Z",
+   "step": "",
+   "message": "",
+   "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
+   "sha256": "634b35023ad43834d30482b9b5d09ce13205064515bdacc9bd401d3c0f859134",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1562,7 +1604,7 @@
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
    "sha256": "33f4ad761aa4feb238ae661f5f1e77bb9c33a4a00f5299ea54fa65cb67d5d353",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1570,13 +1612,27 @@
    "platform": "macos-arm64",
    "app": "1.2.0",
    "verdict": "works",
-   "date": "2026-12-06T14:16:48Z",
+   "date": "2026-12-07T16:24:38Z",
    "step": "",
    "message": "",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
    "sha256": "04fc3cb54eef76c5885349f2882e209b3e1ac71916778cb9c4875c32e4a08882",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-arm64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-07T16:24:32Z",
+   "step": "",
+   "message": "",
+   "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
+   "sha256": "a4a312c4ed2cf22056b263e1d3deff8da5f59dbffab1b80258fa6f94546087f2",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1590,7 +1646,7 @@
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
    "sha256": "33f4ad761aa4feb238ae661f5f1e77bb9c33a4a00f5299ea54fa65cb67d5d353",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1598,13 +1654,27 @@
    "platform": "macos-arm64",
    "app": "1.2.1",
    "verdict": "works",
-   "date": "2026-12-06T14:16:47Z",
+   "date": "2026-12-07T16:24:37Z",
    "step": "",
    "message": "",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
    "sha256": "04fc3cb54eef76c5885349f2882e209b3e1ac71916778cb9c4875c32e4a08882",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-arm64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "date": "2026-12-07T16:24:32Z",
+   "step": "",
+   "message": "",
+   "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
+   "sha256": "a4a312c4ed2cf22056b263e1d3deff8da5f59dbffab1b80258fa6f94546087f2",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1617,7 +1687,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "79fe93d09169c1f6d1fbb68320a8f1cdded2383d504088ad241a435ffd3431df",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1630,7 +1700,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "a43c833b8e5c1a8b576016edda8d725be7dfcdde9502753fc9bb8a3179bb192c",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1643,7 +1713,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "2b00b10fc6ceb851629ee54846a92b7a1c7fef01fb12ef2dddb34fb2cfc009c9",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1657,7 +1727,7 @@
    "adapters": "9c881f3642b9fe96bcf6f455dfd05d376fd49f08",
    "sha256": "60daff3aeb65635eff3e9cd9a59c08cee274c482a879f5bacb25dfaa93c7a3ed",
    "build_commit": "b9b9870d",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1671,7 +1741,7 @@
    "adapters": "9c881f3642b9fe96bcf6f455dfd05d376fd49f08",
    "sha256": "e5fb0e924cf44139c966b2eda2250cd44c4a1e6bea55a14afdcebf29b2120648",
    "build_commit": "40f83a65",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1685,7 +1755,7 @@
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
    "sha256": "33f4ad761aa4feb238ae661f5f1e77bb9c33a4a00f5299ea54fa65cb67d5d353",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1693,13 +1763,27 @@
    "platform": "macos-arm64",
    "app": "dev",
    "verdict": "works",
-   "date": "2026-12-06T14:16:47Z",
+   "date": "2026-12-07T16:24:37Z",
    "step": "",
    "message": "",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
    "sha256": "04fc3cb54eef76c5885349f2882e209b3e1ac71916778cb9c4875c32e4a08882",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-arm64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-07T16:24:31Z",
+   "step": "",
+   "message": "",
+   "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
+   "sha256": "a4a312c4ed2cf22056b263e1d3deff8da5f59dbffab1b80258fa6f94546087f2",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1847,7 +1931,7 @@
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
    "sha256": "33f4ad761aa4feb238ae661f5f1e77bb9c33a4a00f5299ea54fa65cb67d5d353",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1855,13 +1939,27 @@
    "platform": "macos-x86_64",
    "app": "1.2.0",
    "verdict": "works",
-   "date": "2026-12-06T14:20:22Z",
+   "date": "2026-12-07T16:27:44Z",
    "step": "",
    "message": "",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
    "sha256": "04fc3cb54eef76c5885349f2882e209b3e1ac71916778cb9c4875c32e4a08882",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-07T16:27:35Z",
+   "step": "",
+   "message": "",
+   "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
+   "sha256": "a4a312c4ed2cf22056b263e1d3deff8da5f59dbffab1b80258fa6f94546087f2",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1875,7 +1973,7 @@
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
    "sha256": "33f4ad761aa4feb238ae661f5f1e77bb9c33a4a00f5299ea54fa65cb67d5d353",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1883,13 +1981,27 @@
    "platform": "macos-x86_64",
    "app": "1.2.1",
    "verdict": "works",
-   "date": "2026-12-06T14:20:21Z",
+   "date": "2026-12-07T16:27:43Z",
    "step": "",
    "message": "",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
    "sha256": "04fc3cb54eef76c5885349f2882e209b3e1ac71916778cb9c4875c32e4a08882",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "date": "2026-12-07T16:27:35Z",
+   "step": "",
+   "message": "",
+   "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
+   "sha256": "a4a312c4ed2cf22056b263e1d3deff8da5f59dbffab1b80258fa6f94546087f2",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1902,7 +2014,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "79fe93d09169c1f6d1fbb68320a8f1cdded2383d504088ad241a435ffd3431df",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1915,7 +2027,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "a43c833b8e5c1a8b576016edda8d725be7dfcdde9502753fc9bb8a3179bb192c",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1928,7 +2040,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "2b00b10fc6ceb851629ee54846a92b7a1c7fef01fb12ef2dddb34fb2cfc009c9",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1942,7 +2054,7 @@
    "adapters": "9c881f3642b9fe96bcf6f455dfd05d376fd49f08",
    "sha256": "60daff3aeb65635eff3e9cd9a59c08cee274c482a879f5bacb25dfaa93c7a3ed",
    "build_commit": "b9b9870d",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1956,7 +2068,7 @@
    "adapters": "9c881f3642b9fe96bcf6f455dfd05d376fd49f08",
    "sha256": "e5fb0e924cf44139c966b2eda2250cd44c4a1e6bea55a14afdcebf29b2120648",
    "build_commit": "40f83a65",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1970,7 +2082,7 @@
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
    "sha256": "33f4ad761aa4feb238ae661f5f1e77bb9c33a4a00f5299ea54fa65cb67d5d353",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -1978,13 +2090,27 @@
    "platform": "macos-x86_64",
    "app": "dev",
    "verdict": "works",
-   "date": "2026-12-06T14:20:20Z",
+   "date": "2026-12-07T16:27:43Z",
    "step": "",
    "message": "",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
    "sha256": "04fc3cb54eef76c5885349f2882e209b3e1ac71916778cb9c4875c32e4a08882",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-07T16:27:34Z",
+   "step": "",
+   "message": "",
+   "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
+   "sha256": "a4a312c4ed2cf22056b263e1d3deff8da5f59dbffab1b80258fa6f94546087f2",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2132,7 +2258,7 @@
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
    "sha256": "4e189e6cc79b61956252ac2c00f47fd0388692ccb15c9cc5f283b2f5cdf8bc76",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2140,13 +2266,27 @@
    "platform": "windows-x86_64",
    "app": "1.2.0",
    "verdict": "works",
-   "date": "2026-12-06T14:05:28Z",
+   "date": "2026-12-07T16:20:06Z",
    "step": "",
    "message": "",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
    "sha256": "1966938deaad69f74ea6912b0aa3e440ccb48fad087dc01e18826cdf55008297",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "date": "2026-12-07T16:20:01Z",
+   "step": "",
+   "message": "",
+   "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
+   "sha256": "8062a937dca274ccaaa50cab9de5c7039e2b18b5dee2c676b6ab8c215aa2e9b8",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2160,7 +2300,7 @@
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
    "sha256": "4e189e6cc79b61956252ac2c00f47fd0388692ccb15c9cc5f283b2f5cdf8bc76",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2168,13 +2308,27 @@
    "platform": "windows-x86_64",
    "app": "1.2.1",
    "verdict": "works",
-   "date": "2026-12-06T14:05:28Z",
+   "date": "2026-12-07T16:20:05Z",
    "step": "",
    "message": "",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
    "sha256": "1966938deaad69f74ea6912b0aa3e440ccb48fad087dc01e18826cdf55008297",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "windows-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "date": "2026-12-07T16:20:01Z",
+   "step": "",
+   "message": "",
+   "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
+   "sha256": "8062a937dca274ccaaa50cab9de5c7039e2b18b5dee2c676b6ab8c215aa2e9b8",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2187,7 +2341,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "66162d948f0627e48ba82ac049e56dadc168c4b0d8078fda3aefccee6d8896ad",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2200,7 +2354,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "e00322cb6e1954ee63ea64319e46e98babe1566178b52f069033f9463711f3ed",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2213,7 +2367,7 @@
    "message": "",
    "adapters": "7c001ae18eb2e03dd5926df44018209a345a2bd6",
    "sha256": "f2b208b279015ebdbaaeeb866a4a92d91c7bafca3a3f313598ead8e375767e28",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2227,7 +2381,7 @@
    "adapters": "9c881f3642b9fe96bcf6f455dfd05d376fd49f08",
    "sha256": "8f66a574178bc80d038c86a7e3fc40a85252d94e2a4a61806ce93498280b403c",
    "build_commit": "b9b9870d",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2241,7 +2395,7 @@
    "adapters": "9c881f3642b9fe96bcf6f455dfd05d376fd49f08",
    "sha256": "f3e3d96032fb08b7fb3e1a32941738e9e2de404b6d634aa29a490b6516b39e24",
    "build_commit": "40f83a65",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2255,7 +2409,7 @@
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
    "sha256": "4e189e6cc79b61956252ac2c00f47fd0388692ccb15c9cc5f283b2f5cdf8bc76",
    "build_commit": "da3cfdd2",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -2263,13 +2417,27 @@
    "platform": "windows-x86_64",
    "app": "dev",
    "verdict": "works",
-   "date": "2026-12-06T14:05:27Z",
+   "date": "2026-12-07T16:20:05Z",
    "step": "",
    "message": "",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
    "sha256": "1966938deaad69f74ea6912b0aa3e440ccb48fad087dc01e18826cdf55008297",
    "build_commit": "72384698",
-   "last_good": "2026.12.06"
+   "last_good": "2026.12.07"
+  },
+  {
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "date": "2026-12-07T16:20:00Z",
+   "step": "",
+   "message": "",
+   "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
+   "sha256": "8062a937dca274ccaaa50cab9de5c7039e2b18b5dee2c676b6ab8c215aa2e9b8",
+   "build_commit": "0df61b47",
+   "last_good": "2026.12.07"
   },
   {
    "program": "openscad",
@@ -3744,7 +3912,7 @@
    "platform": "linux-x86_64",
    "app": "1.2.0",
    "verdict": "untested",
-   "date": "2026-12-06T14:07:31Z",
+   "date": "2026-12-07T16:21:00Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
@@ -3756,7 +3924,7 @@
    "platform": "linux-x86_64",
    "app": "1.2.1",
    "verdict": "untested",
-   "date": "2026-12-06T14:07:31Z",
+   "date": "2026-12-07T16:21:00Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
@@ -3781,7 +3949,7 @@
    "platform": "linux-x86_64",
    "app": "dev",
    "verdict": "untested",
-   "date": "2026-12-06T14:07:31Z",
+   "date": "2026-12-07T16:21:00Z",
    "step": "no build",
    "message": "upstream publishes no file for this platform in this release",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
@@ -3882,7 +4050,7 @@
    "platform": "macos-arm64",
    "app": "1.2.0",
    "verdict": "works",
-   "date": "2026-12-06T14:16:38Z",
+   "date": "2026-12-07T16:24:23Z",
    "step": "",
    "message": "",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
@@ -3895,7 +4063,7 @@
    "platform": "macos-arm64",
    "app": "1.2.1",
    "verdict": "works",
-   "date": "2026-12-06T14:16:30Z",
+   "date": "2026-12-07T16:24:12Z",
    "step": "",
    "message": "",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
@@ -3921,7 +4089,7 @@
    "platform": "macos-arm64",
    "app": "dev",
    "verdict": "works",
-   "date": "2026-12-06T14:16:18Z",
+   "date": "2026-12-07T16:24:01Z",
    "step": "",
    "message": "",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
@@ -4025,7 +4193,7 @@
    "platform": "macos-x86_64",
    "app": "1.2.0",
    "verdict": "works",
-   "date": "2026-12-06T14:19:58Z",
+   "date": "2026-12-07T16:27:25Z",
    "step": "",
    "message": "",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
@@ -4038,7 +4206,7 @@
    "platform": "macos-x86_64",
    "app": "1.2.1",
    "verdict": "works",
-   "date": "2026-12-06T14:19:35Z",
+   "date": "2026-12-07T16:27:13Z",
    "step": "",
    "message": "",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
@@ -4064,7 +4232,7 @@
    "platform": "macos-x86_64",
    "app": "dev",
    "verdict": "works",
-   "date": "2026-12-06T14:19:18Z",
+   "date": "2026-12-07T16:27:00Z",
    "step": "",
    "message": "",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
@@ -4168,7 +4336,7 @@
    "platform": "windows-x86_64",
    "app": "1.2.0",
    "verdict": "works",
-   "date": "2026-12-06T14:05:18Z",
+   "date": "2026-12-07T16:19:51Z",
    "step": "",
    "message": "",
    "adapters": "04f0c996547bf10b936bb4d2c60e383e17f47786",
@@ -4181,7 +4349,7 @@
    "platform": "windows-x86_64",
    "app": "1.2.1",
    "verdict": "works",
-   "date": "2026-12-06T14:05:12Z",
+   "date": "2026-12-07T16:19:45Z",
    "step": "",
    "message": "",
    "adapters": "4aed7611b532b7d0ed8f492152134972d0873acd",
@@ -4207,7 +4375,7 @@
    "platform": "windows-x86_64",
    "app": "dev",
    "verdict": "works",
-   "date": "2026-12-06T14:05:05Z",
+   "date": "2026-12-07T16:19:39Z",
    "step": "",
    "message": "",
    "adapters": "79fecce5251ab70cdd7d7b479e7b7c687447dcd0",
@@ -11317,6 +11485,438 @@
    "app": "1.2.0",
    "verdict": "works",
    "step": ""
+  },
+  {
+   "date": "2026-12-07T16:19:39Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:19:45Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "windows-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:19:51Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:20:00Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:20:01Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:20:01Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "windows-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:20:05Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "windows-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:20:05Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:20:06Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:20:06Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "windows-x86_64",
+   "app": "1.2.1",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:20:06Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "windows-x86_64",
+   "app": "dev",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:20:06Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "windows-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:21:00Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "linux-x86_64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:21:00Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "linux-x86_64",
+   "app": "1.2.1",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:21:00Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "linux-x86_64",
+   "app": "dev",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:21:06Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "linux-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:21:08Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "linux-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:21:09Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "linux-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:21:14Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "linux-x86_64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:21:14Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "linux-x86_64",
+   "app": "1.2.1",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:21:14Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "linux-x86_64",
+   "app": "dev",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:21:14Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "linux-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:21:14Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "linux-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:21:14Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "linux-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:24:01Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "macos-arm64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:24:12Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "macos-arm64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:24:23Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "macos-arm64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:24:31Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-arm64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:24:32Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-arm64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:24:32Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-arm64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:24:37Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "macos-arm64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:24:37Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "macos-arm64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:24:38Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "macos-arm64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:24:38Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "macos-arm64",
+   "app": "1.2.1",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:24:38Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "macos-arm64",
+   "app": "dev",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:24:38Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "macos-arm64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:27:00Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "macos-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:27:13Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "macos-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:27:25Z",
+   "program": "slicer.snapmaker",
+   "version": "2.4.2",
+   "platform": "macos-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:27:34Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:27:35Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:27:35Z",
+   "program": "openscad",
+   "version": "2026.12.07",
+   "platform": "macos-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:27:43Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "macos-x86_64",
+   "app": "1.2.1",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:27:43Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "macos-x86_64",
+   "app": "dev",
+   "verdict": "works",
+   "step": ""
+  },
+  {
+   "date": "2026-12-07T16:27:44Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "macos-x86_64",
+   "app": "1.2.0",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:27:44Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "macos-x86_64",
+   "app": "1.2.1",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:27:44Z",
+   "program": "freecad",
+   "version": "26.3",
+   "platform": "macos-x86_64",
+   "app": "dev",
+   "verdict": "untested",
+   "step": "no build"
+  },
+  {
+   "date": "2026-12-07T16:27:44Z",
+   "program": "openscad",
+   "version": "2026.12.06",
+   "platform": "macos-x86_64",
+   "app": "1.2.0",
+   "verdict": "works",
+   "step": ""
   }
  ],
  "form_studio": {
@@ -11351,7 +11951,7 @@
   "slicer.bambu": {
    "label": "Slicing for Bambu printers",
    "latest": "02.09.02.62",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "02.09.02.62",
     "retired-1.2.0": "02.09.01.70",
@@ -11365,7 +11965,7 @@
   "slicer.orca": {
    "label": "Slicing for most printers",
    "latest": "2.5.3",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "2.5.3",
     "retired-1.2.0": "2.5.1",
@@ -11379,7 +11979,7 @@
   "slicer.prusa": {
    "label": "Slicing for Prusa printers",
    "latest": "2.9.7",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "2.9.7",
     "retired-1.2.0": "2.9.7",
@@ -11393,7 +11993,7 @@
   "slicer.superslicer": {
    "label": "Slicing with extra settings",
    "latest": "2.5.59.13",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "2.5.59.13",
     "retired-1.2.0": "2.5.59.13",
@@ -11407,7 +12007,7 @@
   "slicer.qidi": {
    "label": "Slicing for QIDI printers",
    "latest": "1.2.5",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "1.2.5",
     "retired-1.2.0": "1.2.5",
@@ -11421,7 +12021,7 @@
   "slicer.elegoo": {
    "label": "Slicing for Elegoo printers",
    "latest": "1.5.3.5",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "1.5.3.5",
     "retired-1.2.0": "1.5.3.5",
@@ -11435,7 +12035,7 @@
   "slicer.snapmaker": {
    "label": "Slicing for Snapmaker printers",
    "latest": "2.4.2",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "2.4.1",
     "retired-1.2.0": "2.4.1",
@@ -11448,8 +12048,8 @@
   },
   "openscad": {
    "label": "Script CAD module",
-   "latest": "2026.12.06",
-   "checked": "2026-12-06T14:00:08Z",
+   "latest": "2026.12.07",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "2026.12.03",
     "retired-1.2.0": "2026.10.11",
@@ -11463,7 +12063,7 @@
   "blender": {
    "label": "Render module",
    "latest": "5.3.0",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "5.3.0",
     "retired-1.2.0": "5.2.3",
@@ -11477,7 +12077,7 @@
   "freecad": {
    "label": "CAD exchange module",
    "latest": "26.3",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "1.1.4",
     "retired-1.2.0": "1.1.4",
@@ -11491,7 +12091,7 @@
   "kicad": {
    "label": "Board module",
    "latest": "10.0.8",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "10.0.8",
     "retired-1.2.0": "10.0.8",
@@ -11505,7 +12105,7 @@
   "freerouting": {
    "label": "Routing module",
    "latest": "2.6.0",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "2.6.0",
     "retired-1.2.0": "2.5.0",
@@ -11519,7 +12119,7 @@
   "runtime.java": {
    "label": "Routing module's Java runtime",
    "latest": "25.0.5.1+2",
-   "checked": "2026-12-06T14:00:08Z",
+   "checked": "2026-12-07T16:15:11Z",
    "pinned": {
     "dev": "25.0.5.1+2",
     "retired-1.2.0": "25.0.5.1+2",
